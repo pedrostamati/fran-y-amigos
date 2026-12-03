@@ -27,6 +27,7 @@ jobs:
         run: |
           mkdir -p www
           cp index.html www/
+          [ -d models ] && cp -r models www/ || true
           [ -f manifest.json ] && cp manifest.json www/ || true
           [ -f sw.js ] && cp sw.js www/ || true
           [ -f icon-192.png ] && cp icon-192.png www/ || true
